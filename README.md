@@ -2,9 +2,9 @@
 
 Computer Science Graduate | Learning Web Development
 
-- 🌱 Currently learning HTML, CSS, and improving my Java skills
+- 🌱 Building foundation in web development
 - 💼 Portfolio: https://workridhimasahu-alt.github.io/my-portfolio/
 - 📫 Reach me at: workridhimasahu@gmail.com
 
- Skills
+ SKILLS - 
 Core Java | HTML & CSS | MySQL | DSA, OOP, DBMS
